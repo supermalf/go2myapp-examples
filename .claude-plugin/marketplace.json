@@ -1,0 +1,11 @@
+{
+  "name": "go2myapp",
+  "owner": { "name": "Visian Systems", "email": "support@go2myapp.com" },
+  "plugins": [
+    {
+      "name": "go2myapp",
+      "source": "./",
+      "description": "One link and QR code for the App Store and Google Play, from your assistant."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "go2myapp",
+  "version": "1.0.0",
+  "description": "Links and QR codes that open the App Store on iPhones, Google Play on Android phones and a website everywhere else. Make, test, change and measure them.",
+  "author": { "name": "Visian Systems", "url": "https://go2myapp.com" },
+  "homepage": "https://go2myapp.com/ai-agents",
+  "repository": "https://github.com/supermalf/go2myapp-examples",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://go2myapp.com/privacy",
+  "keywords": ["app-store", "google-play", "qr-code", "deep-links", "smart-links", "mcp"]
+}

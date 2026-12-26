@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "go2myapp": {
+      "type": "http",
+      "url": "https://go2myapp.com/mcp"
+    }
+  }
+}
