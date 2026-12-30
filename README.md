@@ -37,10 +37,12 @@ Then ask, for example: "Make a separate link for each of these six shops, named 
 | Tool | What it does |
 |---|---|
 | `create_link` | Makes a link and its QR code |
+| `create_links` | Makes up to 50 at once, one for each shop or poster |
 | `list_links`, `get_link` | Finds links, and any with a destination that stopped working |
 | `update_link` | Changes where a link goes; the answer holds the old values |
 | `test_link` | Opens every destination now and says whether it works |
 | `get_stats` | Visits and scans by day, phone, country and referring page |
+| `get_advice` | What needs a look, the most urgent first |
 | `get_account` | The plan and what is used |
 
 ## From a script

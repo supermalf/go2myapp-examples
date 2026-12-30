@@ -1,6 +1,6 @@
 {
   "name": "go2myapp",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Links and QR codes that open the App Store on iPhones, Google Play on Android phones and a website everywhere else. Make, test, change and measure them.",
   "author": { "name": "Visian Systems", "url": "https://go2myapp.com" },
   "homepage": "https://go2myapp.com/ai-agents",

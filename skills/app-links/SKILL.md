@@ -16,11 +16,19 @@ Use the go2myapp MCP server at `https://go2myapp.com/mcp`. The person signs in o
 
 ## Several places
 
-One link for each decision the person could make: a poster they might move, a shop they might drop. Name them campaign, place, piece, in lower case with hyphens: `spring-leeds-window`. Give them all one tag. List the names and ask before you make more than ten; the plan has a limit, which `get_account` shows.
+One link for each decision the person could make: a poster they might move, a shop they might drop. Name them campaign, place, piece, in lower case with hyphens: `spring-leeds-window`. Give them all one tag. List the names and ask before you make more than ten; the plan has a limit, which `get_account` shows. Make them with one call to `create_links`: what they share once, and a name for each. Either all are made or none.
 
 ## Change a link
 
 Printed codes keep pointing at the same link, so a change reaches everybody who scans. Say what the link does now and what it will do, and wait for a yes. After `update_link`, call `test_link`. The answer holds the old values: keep them in your reply so that it can be undone.
+
+## What needs a look
+
+When someone asks how their links are doing or what to improve, start with `get_advice`. It lists dead destinations, links about to end, a missing store that many visitors needed, visits that fell and links nobody has used. It follows plain rules and doesn’t know what is printed or planned, so ask before you change anything.
+
+## By country
+
+`country_urls` sends people in some countries to another address, on every device. It replaces the whole list: read the link first and send back the countries that should stay. The country comes from the visitor's internet address, so it is wrong for some people, such as those on a VPN. Paid plans only.
 
 ## Statistics
 
