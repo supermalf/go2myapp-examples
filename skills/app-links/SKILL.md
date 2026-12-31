@@ -30,6 +30,10 @@ When someone asks how their links are doing or what to improve, start with `get_
 
 `country_urls` sends people in some countries to another address, on every device. It replaces the whole list: read the link first and send back the countries that should stay. The country comes from the visitor's internet address, so it is wrong for some people, such as those on a VPN. Paid plans only.
 
+## Comparing two pages
+
+`second_urls` gives an address a second one, such as another custom product page in the App Store (`ppid=`) or another listing in Google Play (`listing=`). `second_share` is the percentage of visitors who go there. An empty object ends it. We share visitors out by chance, so our visit counts never say which page is better: compare installs or sign-ups in the owner's own statistics. Pro and Business.
+
 ## Statistics
 
 `get_stats` counts visits and scans, not installs. Say so when someone asks about downloads. Compare places over the same days, and don't call a difference of a few scans a result.
